@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested List 3</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean modern font */
+            margin: 40px;
+        }
+        h1 {
+            color: #22c55e; /* Green color for "Untitled" */
+            font-size: 36px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+        /* Level 1: Solid Disc */
+        .level-1 {
+            list-style-type: disc;
+            padding-left: 40px;
+            font-size: 20px;
+            color: #334155;
+        }
+        /* Level 2: Circle */
+        .level-2 {
+            list-style-type: circle;
+            padding-left: 30px;
+            margin-top: 5px;
+        }
+        /* Level 3: Square */
+        .level-3 {
+            list-style-type: square;
+            padding-left: 30px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Untitled</h1>
+
+    <ul class="level-1">
+        <li>first
+            <ul class="level-2">
+                <li>second
+                    <ul class="level-3">
+                        <li>third</li>
+                        <li>fourth</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+</body>
+</html>
